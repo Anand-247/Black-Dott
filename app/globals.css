@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Arial:wght@400;600;700&display=swap");
+
+:root {
+  --font-headline: "Arial", sans-serif;
+  --font-body: "Microsoft Sans Serif", sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+  }
+}
+
+.font-headline {
+  font-family: var(--font-headline);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Dark mode background */
+.dark-mode {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+}
+
+/* Light mode background */
+.light-mode {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
+}
+
+/* Blue gradient effects */
+.gradient-blue {
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(59, 130, 246, 0.3) 0%,
+    rgba(147, 51, 234, 0.2) 50%,
+    transparent 70%
+  );
+}
+
+.gradient-blue-intense {
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(59, 130, 246, 0.6) 0%,
+    rgba(147, 51, 234, 0.4) 50%,
+    transparent 70%
+  );
+}
+
+/* Animation classes */
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Barba transitions */
+.barba-leave-active {
+  transition: opacity 0.5s ease-out;
+}
+
+.barba-leave-to {
+  opacity: 0;
+}
+
+.barba-enter-active {
+  transition: opacity 0.5s ease-in;
+}
+
+.barba-enter {
+  opacity: 0;
+}
+
+.barba-enter-to {
+  opacity: 1;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2563eb;
+}
