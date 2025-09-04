@@ -1,5 +1,5 @@
 "use client"
-import heroImage from "../assets/hero.png"
+// import heroImage from "../assets/hero.png"
 
 
 export function CompanyIntro() {
@@ -7,7 +7,7 @@ export function CompanyIntro() {
     <section
       className="relative w-screen overflow-hidden bg-black"
       style={{
-        backgroundImage: `url(${heroImage.src})`,
+        // backgroundImage: `url(${heroImage.src})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
         height: '1312px',

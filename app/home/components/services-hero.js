@@ -1,5 +1,5 @@
 import { ChevronLeft, ChevronRight } from "lucide-react"
-import heroImage from "../assets/hero.png"
+// import heroImage from "../assets/hero.png"
 
 export function ServicesHero() {
   const services = ["Design", "Database designing", "SEO", "content writing", "Marketing"]
@@ -8,7 +8,7 @@ export function ServicesHero() {
     <section 
       className="bg-black text-white py-16 px-4"
       style={{
-          backgroundImage: `url(${heroImage.src})`,
+          // backgroundImage: `url(${heroImage.src})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat"
