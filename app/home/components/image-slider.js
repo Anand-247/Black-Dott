@@ -9,23 +9,23 @@ export function ImageSlider() {
   const services = [
     {
       name: "Design",
-      image: "/design-portfolio-showcase.png",
+      image: "/homePage/media/section-3/design.webp",
     },
     {
       name: "Database Designing",
-      image: "/web-development-concept.png",
+      image: "/homePage/media/section-3/database.webp",
     },
     {
       name: "SEO",
-      image: "/hero.png",
+      image: "/homePage/media/section-3/seo.webp",
     },
     {
       name: "Content Writing",
-      image: "/vibrant-marketing-graphics.png",
+      image: "/homePage/media/section-3/content-writing.webp",
     },
     {
       name: "Marketing",
-      image: "/abstract-branding-elements.png",
+      image: "/homePage/media/section-3/marketing.webp",
     },
   ]
 
@@ -40,7 +40,7 @@ export function ImageSlider() {
   }
 
   return (
-    <div className="bg-black text-white min-h-screen w-screen flex flex-col">
+    <div className="bg-black text-white min-h-screen w-full flex flex-col">
       {/* Header Text */}
       <div className="pt-16 pb-8 px-8 w-full">
         <h1 className="text-4xl md:text-5xl max-w-7xl mx-auto font-bold leading-tight">

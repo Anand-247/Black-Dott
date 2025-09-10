@@ -46,7 +46,7 @@ export function ServiceHero() {
           >
             <div className="relative rounded-2xl shadow-2xl overflow-hidden">
               <img
-                src="/section-1 bannerll.png"
+                src="/services page/media/section-1 banner_971x673.webp"
                 alt="ICE LAND - Experience the excitement of the slopes and the cozy atmosphere of the mountain lifestyle"
                 className="w-full h-auto object-cover"
               />

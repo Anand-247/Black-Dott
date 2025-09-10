@@ -8,11 +8,8 @@ export function ServicesSection() {
       <div className="max-w-7xl mx-auto">
         {/* Heading */}
         <div className="mb-12">
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight max-w-4xl">
-            Crafting clarity from complexity
-            <br />
-            one idea, one solution, one success at
-            <br />a time.
+          <h2 className="text-2xl md:text-4xl lg:text-5xl font-bold leading-tight">
+            Crafting clarity from complexity one idea, one solution, one success at a time.
           </h2>
         </div>
 

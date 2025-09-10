@@ -2,6 +2,13 @@
 
 import { useEffect, useRef } from "react"
 
+const images = [
+  "homePage/media/section - 4/UI_UX_Design_img_1_343x519.webp",
+  "homePage/media/section - 4/UI_UX_Design_img_3_1410x2250.webp",
+  "homePage/media/section - 4/UI_UX_Design_img_5_1410x2250.webp",
+  "homePage/media/section - 4/UI_UX_Design_img_1_343x519.webp",
+]
+
 export function ParallaxSection() {
   const sectionRef = useRef(null)
   const boxesRef = useRef([])
@@ -45,36 +52,55 @@ export function ParallaxSection() {
       ref={sectionRef}
       className="relative min-h-screen bg-gray-800 overflow-hidden flex items-center justify-center"
     >
-      {/* Floating Boxes */}
+      {/* Floating Images - Four Corners */}
+      {/* Top Left */}
       <div
         ref={(el) => addBoxRef(el, 0)}
-        className="absolute top-20 left-20 w-32 h-32 bg-gray-600 rounded-lg transition-transform duration-100 ease-out"
-      />
+        className="absolute top-8 left-8 w-32 h-32 rounded-lg overflow-hidden shadow-lg transition-transform duration-100 ease-out bg-gray-600"
+      >
+        <img
+          src={images[0]}
+          alt="Portfolio 1"
+          className="object-cover w-full h-full"
+          draggable={false}
+        />
+      </div>
+      {/* Top Right */}
       <div
         ref={(el) => addBoxRef(el, 1)}
-        className="absolute top-16 right-20 w-40 h-24 bg-gray-600 rounded-lg transition-transform duration-100 ease-out"
-      />
+        className="absolute top-8 right-8 w-32 h-32 rounded-lg overflow-hidden shadow-lg transition-transform duration-100 ease-out bg-gray-600"
+      >
+        <img
+          src={images[1]}
+          alt="Portfolio 2"
+          className="object-cover w-full h-full"
+          draggable={false}
+        />
+      </div>
+      {/* Bottom Left */}
       <div
         ref={(el) => addBoxRef(el, 2)}
-        className="absolute bottom-32 left-16 w-48 h-32 bg-gray-600 rounded-lg transition-transform duration-100 ease-out"
-      />
+        className="absolute bottom-8 left-8 w-32 h-32 rounded-lg overflow-hidden shadow-lg transition-transform duration-100 ease-out bg-gray-600"
+      >
+        <img
+          src={images[2]}
+          alt="Portfolio 3"
+          className="object-cover w-full h-full"
+          draggable={false}
+        />
+      </div>
+      {/* Bottom Right */}
       <div
         ref={(el) => addBoxRef(el, 3)}
-        className="absolute bottom-40 right-32 w-28 h-28 bg-gray-600 rounded-lg transition-transform duration-100 ease-out"
-      />
-      <div
-        ref={(el) => addBoxRef(el, 4)}
-        className="absolute bottom-20 right-16 w-36 h-48 bg-gray-600 rounded-lg transition-transform duration-100 ease-out"
-      />
-      <div
-        ref={(el) => addBoxRef(el, 5)}
-        className="absolute top-1/2 left-8 w-24 h-40 bg-gray-600 rounded-lg transition-transform duration-100 ease-out"
-      />
-      <div
-        ref={(el) => addBoxRef(el, 6)}
-        className="absolute top-1/3 right-8 w-32 h-20 bg-gray-600 rounded-lg transition-transform duration-100 ease-out"
-      />
-
+        className="absolute bottom-8 right-8 w-32 h-32 rounded-lg overflow-hidden shadow-lg transition-transform duration-100 ease-out bg-gray-600"
+      >
+        <img
+          src={images[3]}
+          alt="Portfolio 4"
+          className="object-cover w-full h-full"
+          draggable={false}
+        />
+      </div>
       {/* Central Content */}
       <div className="text-center z-10">
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Built by us, backed by us</h2>

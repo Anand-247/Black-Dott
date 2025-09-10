@@ -7,19 +7,19 @@ const workSteps = [
     id: "strategy",
     title: "Strategy",
     description: "We analyze your business goals and create a comprehensive strategy.",
-    image: "/strategy-image.png",
+    image: "/homePage/media/section-1/section-1_tab_418x875.webp",
   },
   {
     id: "research",
     title: "User Research",
     description: "Deep dive into user behavior and market analysis.",
-    image: "/research-image.png",
+    image: "/homePage/media/section - 4/UI_UX_Design_img_1_343x519.webp",
   },
   {
     id: "design",
     title: "UX/UI Design",
     description: "Crafting beautiful and functional user experiences.",
-    image: "/design-image.png",
+    image: "/homePage/media/section - 4/UI_UX_Design_img_1_343x519.webp",
   },
   {
     id: "development",

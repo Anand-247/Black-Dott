@@ -7,26 +7,26 @@ const features = [
     title: "Speed Meets Simplicity",
     description:
       "We're redefining the way you think about digital solutions. Our streamlined approach ensures rapid delivery without compromising on quality or functionality.",
-    image: "/speed-simplicity-interface.png",
+    image: "/services page/media/section_2_speed_meets_720x544.mp4",
   },
   {
     title: "Your First 12 Months, Fully Covered",
     description:
       "Complete peace of mind with our comprehensive 12-month coverage including updates, maintenance, and dedicated support.",
     features: ["24/7 Technical Support", "Regular Updates", "Performance Analytics", "Security Monitoring"],
-    image: "/12-months-coverage-dashboard.png",
+    image: "/services page/media/Section_2_SEO-Friendly_800x600.mp4",
   },
   {
     title: "Fully SEO-Friendly, Built with Modern Technology",
     description:
       "Every project is optimized for search engines from day one, using cutting-edge technology and best practices for maximum visibility.",
-    image: "/seo-optimization-tech.png",
+    image: "/services page/media/section_2_Strategic Partnership_2160x3840.mp4",
   },
   {
     title: "Strategic Partnership & Ongoing Support",
     description:
       "More than just service providers, we become your strategic partners, offering ongoing consultation, support, and growth strategies.",
-    image: "/strategic-partnership-support.png",
+    image: "/services page/media/section_2_speed_meets_720x544.mp4",
   },
 ]
 
@@ -57,7 +57,15 @@ export function WhyDifferent() {
   }, [])
 
   return (
-    <section className="py-20 bg-black">
+    <section 
+      className="py-20 bg-black"
+      style={{
+        backgroundImage: "url('/services page/section-2-bg.png')",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat"
+      }}
+    >
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">Why We're Different</h2>
@@ -92,10 +100,14 @@ export function WhyDifferent() {
               </div>
 
               <div className={`${index % 2 === 1 ? "lg:col-start-1" : ""}`}>
-                <div className="bg-gray-800 rounded-2xl p-8 shadow-2xl transform hover:scale-105 transition-transform duration-500">
-                  <img
+                <div className="bg-gray-800 rounded-2xl overflow-hidden shadow-2xl transform hover:scale-105 transition-transform duration-500">
+                  <video
                     src={feature.image || "/placeholder.svg"}
                     alt={feature.title}
+                    playsInline
+                    autoPlay
+                    loop
+                    muted
                     className="w-full h-80 object-cover rounded-lg"
                   />
                 </div>
