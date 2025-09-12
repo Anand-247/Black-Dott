@@ -1,31 +1,25 @@
 "use client"
 
-
-
 export function BuildSection() {
   return (
-    <section className="min-h-screen bg-black relative overflow-hidden flex items-center justify-center">
-      {/* Grid pattern background */}
-      <div
-        className="absolute inset-0 opacity-10"
-        style={{
-          backgroundImage: `
-            linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)
-          `,
-          backgroundSize: "50px 50px",
-        }}
-      />
-
+    <section className="min-h-screen bg-black relative overflow-hidden flex flex-col items-center justify-center">
       <div className="relative z-10 text-center max-w-4xl mx-auto px-6">
         {/* Main heading */}
-        <h2 className="text-5xl md:text-6xl font-bold text-white mb-6 font-sans">Build smarter, launch faster.</h2>
+        <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-8 font-sans leading-tight">
+          Build smarter, launch faster.
+        </h2>
 
         {/* Subtext */}
-        <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-          We help startups and enterprises build, test, and launch digital products with speed and precision. From
-          concept to deployment in record time.
+        <p className="text-white text-base md:text-lg lg:text-xl max-w-3xl mx-auto leading-relaxed mb-16">
+          We help brands, startups, and entrepreneurs transform ideas into powerful digital platforms - with clarity, speed, and precision.
         </p>
+
+        {/* Publish Button */}
+        <div className="relative">
+          <button className="bg-blue-500 hover:bg-blue-600 text-white font-bold py-6 px-16 rounded-2xl text-2xl transition-all duration-300 transform hover:scale-105 shadow-2xl shadow-blue-500/50 border-2 border-blue-400 hover:shadow-blue-500/70">
+            Publish
+          </button>
+        </div>
       </div>
     </section>
   )

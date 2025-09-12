@@ -20,9 +20,9 @@ export default function Home() {
       <ImageSlider />
       <HowWeWork />
       <PortfolioGrid />
-      <BuildSection />
       {/* <ServicesPreview /> */}
       <ParallaxSection />
+      <BuildSection />
       <Footer />
     </div>
   )
