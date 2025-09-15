@@ -22,42 +22,31 @@ export function QualitySection() {
               </div>
             </div>
           </div>
-          {/* Right: Image A */}
-          <div className="lg:w-1/2 lg:pl-8">
-            <div className="relative h-[420px] bg-gray-800 rounded-lg overflow-hidden">
-              <img
-                src="/homePage/media/section - 4/UI_UX_Design_img_1_343x519.webp"
-                alt="Design showcase"
-                className="absolute inset-0 w-full h-full object-cover"
-              />
-            </div>
-          </div>
         </div>
-
-        {/* Part 2: 2 items with Image B */}
-        <div className="flex flex-col-reverse lg:flex-row items-start justify-between">
-          {/* Left: Image B */}
-          <div className="lg:w-1/2 lg:pr-8 mt-12 lg:mt-0">
-            <div className="relative h-[420px] bg-gray-800 rounded-lg overflow-hidden">
-              <img
-                src="/homePage/media/section - 5/section-5_img_3_525x327.webp"
-                alt="Project portfolio"
-                className="absolute inset-0 w-full h-full object-cover"
-              />
+        {/* Right: Image A */}
+        <div className="lg:w-full flex">
+          
+          <div className="flex w-1/2 flex-col-reverse lg:flex-row items-start">
+            {/* Right: 2 items */}
+            <div className="lg:w-1/2">
+              <div className="space-y-6">
+                <div>
+                  <h3 className="text-xl font-semibold text-white mb-2">Deliver real results, fast</h3>
+                  <p className="text-gray-300">Execute projects efficiently with measurable outcomes.</p>
+                </div>
+                <div>
+                  <h3 className="text-xl font-semibold text-white mb-2">Collaborate with clarity</h3>
+                  <p className="text-gray-300">Transparent communication and seamless project management.</p>
+                </div>
+              </div>
             </div>
           </div>
-          {/* Right: 2 items */}
-          <div className="lg:w-1/2 lg:pl-12">
-            <div className="space-y-6">
-              <div>
-                <h3 className="text-xl font-semibold text-white mb-2">Deliver real results, fast</h3>
-                <p className="text-gray-300">Execute projects efficiently with measurable outcomes.</p>
-              </div>
-              <div>
-                <h3 className="text-xl font-semibold text-white mb-2">Collaborate with clarity</h3>
-                <p className="text-gray-300">Transparent communication and seamless project management.</p>
-              </div>
-            </div>
+          <div className="relative h-[620px] w-full bg-gray-800 rounded-lg overflow-hidden">
+            <img
+              src="/homePage/media/section - 4/UI_UX_Design_img_1_343x519.webp"
+              alt="Design showcase"
+              className="absolute inset-0 w-full h-full object-cover"
+            />
           </div>
         </div>
       </div>

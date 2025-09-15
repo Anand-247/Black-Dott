@@ -60,7 +60,7 @@ export function WhyDifferent() {
     <section 
       className="py-20 bg-black"
       style={{
-        backgroundImage: "url('/services page/section-2-bg.png')",
+        backgroundImage: "url('/servicesPage/section-2 (1).png')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat"

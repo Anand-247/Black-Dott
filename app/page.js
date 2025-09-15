@@ -16,7 +16,7 @@ export default function Home() {
     <div className="min-h-screen">
       <HeroSection />
       <QualitySection />
-      <CompanyIntro />
+      {/* <CompanyIntro /> */}
       <ImageSlider />
       <HowWeWork />
       <PortfolioGrid />
