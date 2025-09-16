@@ -8,7 +8,7 @@ import { Footer } from "../../components/footer"
 export default function ServicesPage() {
   return (
     <main className="bg-black text-white">
-      <ServiceHeader />
+      {/* <ServiceHeader /> */}
       <ServiceHero />
       <WhyDifferent />
       <ServicesGrid />

@@ -39,7 +39,7 @@ export function ServiceFAQ() {
   }
 
   return (
-    <section className="py-20 bg-gray-700">
+    <section className="py-52 bg-gray-900">
       <div className="container mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-16 items-start">
           <div>
@@ -52,10 +52,10 @@ export function ServiceFAQ() {
 
           <div className="space-y-4">
             {faqs.map((faq, index) => (
-              <div key={index} className="border-b border-gray-800">
+              <div key={index} className="border-b border-gray-300">
                 <button
                   onClick={() => toggleItem(index)}
-                  className="w-full py-6 text-left flex items-center justify-between hover:opacity-80 transition-opacity duration-200"
+                  className="w-full py-2 text-left flex items-center justify-between hover:opacity-80 transition-opacity duration-200"
                 >
                   <span className="text-white font-medium text-lg pr-4">{faq.question}</span>
                   {openItems.includes(index) ? (
